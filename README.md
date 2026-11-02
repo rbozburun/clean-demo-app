@@ -1,4 +1,4 @@
-# demo-clean-app
+# clean-demo-app
 
 Tiny static site used alongside https://github.com/rbozburun/devsecops-udemy
 to demonstrate the SAST Quality Gate passing end to end in the shared
